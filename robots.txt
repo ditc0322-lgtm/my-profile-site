@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ditc0322-lgtm.github.io/my-profile-site/sitemap.xml
